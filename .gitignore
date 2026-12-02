@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+
+# Environment & local secrets
+.env*
+!.env.example
+*.local
+
+# Local tokens, keys & credentials
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+*token*.json
+*credentials*.json
+*secrets*.json
+.npmrc
+.pypirc
+
